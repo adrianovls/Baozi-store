@@ -135,8 +135,8 @@
                   "const j = pm.response.json();",
                   "pm.collectionVariables.set(\"pedidoId\", j.id);",
                   "pm.test(\"Pedido ligado ao cliente e ao produto\", function () {",
-                  "  pm.expect(String(j.clienteId)).to.eql(pm.collectionVariables.get(\"clienteId\"));",
-                  "  pm.expect(String(j.produtoId)).to.eql(pm.collectionVariables.get(\"produtoId\"));",
+                  "  pm.expect(String(j.clienteId)).to.eql(String(pm.collectionVariables.get(\"clienteId\")));",
+                  "  pm.expect(String(j.produtoId)).to.eql(String(pm.collectionVariables.get(\"produtoId\")));",
                   "});"
                 ]
               }
